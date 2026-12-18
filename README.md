@@ -1,7 +1,7 @@
 # Hi, I'm Samuel 👋
 
 **Data Analyst · SQL · Python · Power BI · Excel**
-📍 Barranquilla, Colombia  | Spanish · English · Korean
+📍 Colombia  | Spanish · English · Korean
 
 I'm a data analyst with a background in architecture, and I enjoy turning messy, scattered data into reports and dashboards that people can act on.
 
